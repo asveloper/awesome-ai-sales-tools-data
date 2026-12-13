@@ -1,0 +1,11 @@
+name: "Lead Scorer"
+description: "Cloud workspace for B2B sales teams to qualify prospects, review outreach and track opportunities through close from their AI agent. The same workspace supports inbound signals and LinkedIn content. The CRM and standard MCP access are free."
+source_url: "https://lead-scorer.com/"
+category: "CRM AI Assistants"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "api"
+icon_url: "https://raw.githubusercontent.com/nymphar-ai/lead-scorer-plugin/466f8005185bf2b3d2c2374ed349e2d2b78a9020/plugins/lead-scorer-outreach/assets/logo.png"
+markdown: "## Workflow\n\nB2B founders and sales teams can connect their AI agent to a hosted Lead Scorer workspace over OAuth. They can qualify prospects against their offer, prepare LinkedIn and email outreach for approval, and track sales opportunities through close. Content Studio is in early access and brings market watch, posts and comments, and the scheduling of approved LinkedIn content into the same workspace.\n\n## Pricing\n\nFreemium. The core CRM and standard MCP access are free. Pro is €99 per month. Enrichment and scoring can use credits.\n\n## Links\n\n- Website: <https://lead-scorer.com/>\n- Pricing: <https://lead-scorer.com/#pricing>\n- MCP connection guide: <https://lead-scorer.com/docs/mcp>\n- Agent plugin: <https://lead-scorer.com/plugin>\n"
+updated_at: "2026-12-13 08:22"
